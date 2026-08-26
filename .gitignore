@@ -1,0 +1,8 @@
+# AnyCloud Studio — do not commit datasets or model dumps\ndata/**\n!data/README.md\n!data/sample*\n!data/examples/**\ndatasets/\ndataset/\nraw-data/\nmodels/**\n!models/README.md\nartifacts/\nmlruns/\n*.parquet\n*.feather\n*.h5\n*.hdf5\n*.pkl\n*.pickle\n*.npy\n*.npz\n*.safetensors\n*.ckpt\n*.onnx\n*.joblib\n
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+node_modules/
